@@ -1,0 +1,33 @@
+# Core Frameworks
+langchain>=0.2.19
+langchain-community>=0.2.19
+langchain-huggingface>=0.0.3
+langchain-core>=0.2.43
+langchain-chroma>=0.1.4
+langchain-groq
+
+# HuggingFace & Metadata Fixes (Important for your error)
+huggingface-hub>=0.24.0
+transformers>=4.44.0
+importlib-metadata>=8.4.0
+packaging>=24.1
+tqdm>=4.66.0
+
+# Models & Vector Stores
+sentence-transformers>=3.0.1
+faiss-cpu>=1.8.0
+
+# API & Environment
+groq>=0.9.0
+python-dotenv>=1.0.1
+
+# Data Ingestion & Utils
+pandas
+ipykernel
+pypdf
+pymupdf
+bs4
+arxiv
+wikipedia
+
+ipywidgets
